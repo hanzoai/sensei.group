@@ -1,0 +1,406 @@
+export interface CaseStudy {
+  id: number;
+  slug: string;
+  title: string;
+  tagline: string;
+  category: string;
+  summary: string;
+  headlineMetric: string;
+  headlineMetricLabel: string;
+  secondaryMetric?: string;
+  logoPath?: string;
+  overviewImage: string;
+  detailImage: string;
+  fullDescription: string[];
+  strategy: string[];
+  results: string[];
+  hanzoStack: string[];
+  nextSlug: string;
+}
+
+export const CASE_STUDIES: CaseStudy[] = [
+  {
+    id: 7,
+    slug: "triller",
+    title: "Triller",
+    tagline: "Expanding Digital Entertainment",
+    category: "Entertainment & Social",
+    summary: "Grow Triller's global user base and amplify brand visibility through digital cultural moments.",
+    headlineMetric: "169M",
+    headlineMetricLabel: "TrillerFest Global Reach",
+    secondaryMetric: "50M → 82M MAU",
+    logoPath: "/assets/companies/triller.png",
+    overviewImage: "/assets/hanzo-site-animation/block2/30.png",
+    detailImage: "/assets/innovation/conference.png",
+    fullDescription: [
+      "Launched TrillerFest, deploying AI-driven advertising, precision audience discovery, influencer partnerships, and high-impact video creative to accelerate engagement and user acquisition across social channels.",
+      "Reached 169M people via TrillerFest, lifting monthly active users from 50M to over 82M and scaling YouTube subscribers from 0 to 100K+ in 5 days with a 150% surge in social media engagement.",
+    ],
+    strategy: [
+      "Launched TrillerFest, a global digital music festival engineered for viral social distribution.",
+      "Deployed AI-driven advertising to capture high-intent audiences across international markets.",
+      "Engineered continuous engagement and acquisition loops through rapid creative experimentation.",
+      "Mobilized creator and influencer partnerships to compound credibility and organic reach.",
+      "Produced high-impact video assets tuned for short-form social conversion.",
+    ],
+    results: [
+      "Reached 169M people through TrillerFest.",
+      "Increased monthly active users (MAU) from 50M to over 82M.",
+      "Grew YouTube subscribers from 0 to over 100,000 in 5 days.",
+      "Achieved a 150% increase in social media engagement during TrillerFest.",
+      "Positioned Triller as a leading global digital entertainment platform.",
+    ],
+    hanzoStack: ["Campaigns", "Social", "Insights", "Marketing"],
+    nextSlug: "damon",
+  },
+  {
+    id: 3,
+    slug: "damon",
+    title: "Damon Motors",
+    tagline: "A Revolutionary Launch",
+    category: "Mobility & Hardware",
+    summary: "Launch Damon Motors and turn flagship electric superbike reveals into record-breaking pre-orders.",
+    headlineMetric: "541:1",
+    headlineMetricLabel: "Return on Ad Spend (ROAS)",
+    secondaryMetric: "$100M+ Total Sales",
+    logoPath: "/assets/companies/damon.png",
+    overviewImage: "/assets/hanzo-site-animation/block0/25.png",
+    detailImage: "/assets/innovation/conference.png",
+    fullDescription: [
+      "Executed full-funnel launch and growth strategy for Damon electric motorcycles: conversion-engineered landing experiences, targeted lifecycle email, dynamic AI-personalized ads, CES flagship launches, and cinematic product films.",
+      "Generated $8.4M in first-month sales at 541:1 ROAS, won CES 2020 and 2022 Best in Innovation honors, drove a 200% surge in web traffic, and contributed to over $100M in cumulative reservation sales.",
+    ],
+    strategy: [
+      "Designed and optimized conversion-first reservation pages for flagship pre-orders.",
+      "Executed targeted lifecycle email and dynamic paid acquisition campaigns.",
+      "Leveraged Sensei's AI engine for personalized, event-driven creative delivery.",
+      "Orchestrated flagship launch moments at CES 2020 and CES 2022 to capture global press and demand.",
+      "Produced high-impact video storytelling showcasing Damon's electric powertrain and safety innovation.",
+    ],
+    results: [
+      "Generated $8.4M in sales within the first month.",
+      "Achieved a return on ad spend (ROAS) of 541:1.",
+      "Won CES 2020 and 2022, contributing to over $100M in sales.",
+      "Increased website traffic by 200% during the launch period.",
+      "Established Damon Motors as a category leader in electric motorcycles.",
+    ],
+    hanzoStack: ["Campaigns", "Marketing", "CRM", "Kai"],
+    nextSlug: "skully",
+  },
+  {
+    id: 5,
+    slug: "skully",
+    title: "SKULLY AR-1",
+    tagline: "Revolutionizing Motorcycle Helmets",
+    category: "Connected Hardware & AR",
+    summary: "Ignite global demand and crowdfunding velocity for the world's first augmented-reality smart helmet.",
+    headlineMetric: "$5.8M",
+    headlineMetricLabel: "Combined Launch Raised",
+    secondaryMetric: "Tens of Millions Reached",
+    logoPath: "/assets/companies/skully.svg",
+    overviewImage: "/assets/hanzo-site-animation/block1/18.png",
+    detailImage: "/assets/innovation/hardwork.png",
+    fullDescription: [
+      "Built high-converting landing pages and crowdfunding engines powered by Sensei AI for targeted ads, email automation, creator endorsements, and launch films for the SKULLY AR-1 helmet.",
+      "Raised $2.5M on Indiegogo and an additional $3.3M directly through Sensei ($5.8M total), reaching tens of millions of prospective riders and boosting website traffic by 30% during the campaign.",
+    ],
+    strategy: [
+      "Built compelling pre-order landing funnels and record-setting crowdfunding campaigns.",
+      "Deployed Sensei AI for precision paid targeting and lifecycle email marketing.",
+      "Activated rider communities with dynamic content and social media launches.",
+      "Partnered with motorcycle influencers and technology press to drive earned credibility.",
+      "Produced flagship product films highlighting heads-up display and rear-view AR capabilities.",
+    ],
+    results: [
+      "Raised $2.5M on Indiegogo and an additional $3.3M through Sensei ($5.8M total).",
+      "Reached tens of millions of potential customers, establishing category leadership.",
+      "Achieved a 30% increase in website traffic during the crowdfunding campaign.",
+      "Positioned SKULLY AR-1 as a pioneering innovator in connected helmets.",
+      "Built a passionate community of early adopters and brand advocates.",
+    ],
+    hanzoStack: ["Campaigns", "Flow", "Marketing", "Social"],
+    nextSlug: "bellabeat",
+  },
+  {
+    id: 1,
+    slug: "bellabeat",
+    title: "Bellabeat Leaf",
+    tagline: "Transforming Health and Wellness",
+    category: "Consumer Health & Wearables",
+    summary: "Launch Bellabeat's LEAF wearable and acquire the first 250,000 health-focused users.",
+    headlineMetric: "250K",
+    headlineMetricLabel: "First-Year Sign-ups",
+    secondaryMetric: "60K LEAF Devices Sold",
+    logoPath: "/assets/companies/beallabeat.png",
+    overviewImage: "/assets/hanzo-site-animation/block1/20.png",
+    detailImage: "/assets/innovation/team.png",
+    fullDescription: [
+      "Optimized direct-to-consumer landing flows, orchestrated targeted lifecycle email campaigns, deployed AI-personalized social advertising, and built wellness creator partnerships for Bellabeat LEAF.",
+      "Delivered 250,000 sign-ups in year one, 60,000 LEAF hardware units sold, a 150% traffic surge in six months, and a 5% email conversion rate.",
+    ],
+    strategy: [
+      "Designed and optimized conversion landing pages tailored to women's wellness buyers.",
+      "Executed segmented email marketing programs for health and mindfulness audiences.",
+      "Leveraged Sensei's AI engine for personalized advertising across social platforms.",
+      "Built editorial content engines to compound organic awareness and trust.",
+      "Activated wellness influencers to drive social proof and sustained referral demand.",
+    ],
+    results: [
+      "Achieved 250,000 sign-ups within the first year.",
+      "Sold 60,000 LEAF devices, driving major direct-to-consumer revenue growth.",
+      "Increased website traffic by 150% within six months of launch.",
+      "Achieved a 5% conversion rate from targeted email marketing campaigns.",
+      "Established Bellabeat LEAF as a top consumer health and wellness wearable.",
+    ],
+    hanzoStack: ["Insights", "CRM", "Marketing", "Social"],
+    nextSlug: "casper",
+  },
+  {
+    id: 2,
+    slug: "casper",
+    title: "Casper Blockchain",
+    tagline: "Empowering Blockchain Innovation",
+    category: "Infrastructure & Web3",
+    summary: "Launch Casper's enterprise blockchain, orchestrate global validator scale, and establish DEVxDAO.",
+    headlineMetric: "$1.34B",
+    headlineMetricLabel: "All-Time-High Market Cap",
+    secondaryMetric: "+300% Dev Participation",
+    logoPath: "/assets/companies/casperlabs.svg",
+    overviewImage: "/assets/hanzo-site-animation/block2/45.png",
+    detailImage: "/assets/innovation/conference.png",
+    fullDescription: [
+      "Partnered across engineering, node orchestration, developer ecosystem growth, compliant Swiss association DAO design (DEVxDAO), and global launch communications for Casper.",
+      "Casper Labs reached a $1.34B all-time-high market capitalization, scaled validator infrastructure, established a pioneering regulatory-compliant developer DAO, and grew developer participation by 300% in six months.",
+    ],
+    strategy: [
+      "Contributed to scalable, enterprise-grade blockchain launch readiness and developer experience.",
+      "Built node orchestration software to streamline validator deployment and fleet operations.",
+      "Launched and scaled managed infrastructure for hosting Casper network nodes.",
+      "Spearheaded DEVxDAO architecture aligned with Swiss association governance requirements.",
+      "Executed global developer, institutional, and press campaigns to ignite network adoption.",
+    ],
+    results: [
+      "Casper Labs reached an all-time-high market capitalization of $1.34 billion.",
+      "Deployed a scalable, enterprise-ready network supporting complex smart contracts.",
+      "Established DEVxDAO, providing a compliant decentralized framework for ecosystem grants.",
+      "Built a global community of developers, validators, and enterprise partners.",
+      "Achieved a 300% increase in developer participation within the first six months.",
+    ],
+    hanzoStack: ["Enso", "Flow", "Campaigns", "Science"],
+    nextSlug: "cover",
+  },
+  {
+    id: 6,
+    slug: "cover",
+    title: "COVER.BUILD",
+    tagline: "Redefining Homebuilding",
+    category: "Architecture & PropTech",
+    summary: "Transform residential construction with precision-engineered modular backyard homes.",
+    headlineMetric: "80K sq ft",
+    headlineMetricLabel: "Precision Modular Factory",
+    secondaryMetric: "AI-Driven Luxury Acquisition",
+    logoPath: "/assets/companies/cover.png",
+    overviewImage: "/assets/hanzo-site-animation/block0/15.png",
+    detailImage: "/assets/innovation/hardwork.png",
+    fullDescription: [
+      "Developed brand positioning and digital acquisition strategy for Cover, refined high-intent buyer journeys, supported factory workflow optimization across its 80,000-square-foot facility, and produced architectural films backed by AI-targeted real estate campaigns.",
+    ],
+    strategy: [
+      "Crafted category-defining brand architecture positioning Cover at the apex of modular living.",
+      "Optimized digital consultation and configurator conversion journeys for discerning homeowners.",
+      "Aligned go-to-market demand pacing with Cover's 80,000-square-foot precision factory workflows.",
+      "Deployed AI-driven advertising targeting luxury real estate owners and property investors.",
+      "Produced architectural video storytelling demonstrating design quality and rapid installation.",
+    ],
+    results: [
+      "Positioned Cover as a category leader in precision-engineered modular backyard homes.",
+      "Elevated digital buyer experience with high-intent consultation pipelines.",
+      "Unified brand narrative, architectural film, and targeted AI acquisition for high-ticket conversions.",
+    ],
+    hanzoStack: ["Marketing", "CRM", "Campaigns", "Insights"],
+    nextSlug: "arca",
+  },
+  {
+    id: 9,
+    slug: "arca",
+    title: "Arca",
+    tagline: "Innovating in Crypto Finance",
+    category: "Institutional FinTech",
+    summary: "Launch and scale Arca's institutional digital asset funds and regulated tokenization platform.",
+    headlineMetric: "$100M+ AUM",
+    headlineMetricLabel: "Institutional Assets Managed",
+    secondaryMetric: "+150% Fundraising Traffic",
+    logoPath: "/assets/companies/arca.png",
+    overviewImage: "/assets/hanzo-site-animation/block2/18.png",
+    detailImage: "/assets/innovation/conference.png",
+    fullDescription: [
+      "Served as founding CMO and CTO leadership: shaped institutional brand strategy, built conversion-ready investor funnels, engineered the first regulated securities tokenization platform, and executed institutional fundraising campaigns.",
+      "Arca scaled to hundreds of millions in assets under management, launched a pioneering regulated tokenized closed-end fund, and lifted website traffic by 150% during key fundraising windows.",
+    ],
+    strategy: [
+      "Developed an institutional-grade brand and positioning strategy for digital asset management.",
+      "Designed and optimized investor landing surfaces and accredited onboarding flows.",
+      "Executed multi-channel institutional fundraising and thought-leadership campaigns.",
+      "Architected the first regulated securities tokenization platform for closed-end fund issuance.",
+      "Provided hands-on executive CMO and CTO leadership across marketing, technology, and operations.",
+    ],
+    results: [
+      "Arca scaled to hundreds of millions in assets under management (AUM).",
+      "Successfully secured substantial commitments from institutional investors.",
+      "Established the first regulated securities tokenization platform enabling tokenized fund products.",
+      "Increased website traffic by 150% during institutional fundraising campaigns.",
+      "Cemented Arca's standing as a pioneer in regulated digital asset finance.",
+    ],
+    hanzoStack: ["CRM", "Insights", "Enso", "Kai"],
+    nextSlug: "kanoa",
+  },
+  {
+    id: 10,
+    slug: "kanoa",
+    title: "KANOA",
+    tagline: "Elevating the Audio Experience",
+    category: "Consumer Audio Hardware",
+    summary: "Launch KANOA true wireless earphones and scale direct pre-orders with disciplined CPA.",
+    headlineMetric: "$7M+",
+    headlineMetricLabel: "Pre-Order Revenue Raised",
+    secondaryMetric: "$30 CPA on $149 Unit",
+    logoPath: "/assets/companies/cycliq.png",
+    overviewImage: "/assets/hanzo-site-animation/block1/10.png",
+    detailImage: "/assets/innovation/team.png",
+    fullDescription: [
+      "Paired KANOA with top-tier crowdfunding infrastructure and Sensei's full analytics, commerce, and programmatic advertising stack — focusing relentlessly on unit economics and human-centered creative.",
+      "Generated over $7M in total pre-orders ($1M+ monthly velocity), acquired 150,000+ users and 45,000+ paying customers at a $30 CPA on a $149 product price point, and increased launch traffic by 200%.",
+    ],
+    strategy: [
+      "Connected KANOA with premier launch partners for a high-velocity crowdfunding rollout.",
+      "Deployed Sensei's unified analytics, e-commerce, and programmatic advertising stack.",
+      "Combined algorithmic bidding with human-centric creative iteration to compress acquisition costs.",
+      "Produced flagship product films demonstrating acoustic engineering and industrial design.",
+      "Mobilized tech and lifestyle creators to build early buyer confidence.",
+    ],
+    results: [
+      "Raised over $7M, sustaining $1M+ in monthly pre-orders.",
+      "Acquired 150,000+ users and 45,000+ direct paying customers.",
+      "Achieved a $30 CPA against a $149 retail price point.",
+      "Increased website traffic by 200% throughout the crowdfunding campaign.",
+      "Positioned KANOA as an early breakout innovator in true wireless audio.",
+    ],
+    hanzoStack: ["Campaigns", "Insights", "Science", "Marketing"],
+    nextSlug: "myle",
+  },
+  {
+    id: 4,
+    slug: "myle",
+    title: "MYLE TAP",
+    tagline: "Launching the First Wearable AI Device",
+    category: "Wearable AI Hardware",
+    summary: "Bring MYLE TAP — a voice-first wearable AI device converting thoughts into actions — to market.",
+    headlineMetric: "$175K",
+    headlineMetricLabel: "Indiegogo Backed (1,044 Backers)",
+    secondaryMetric: "+150% Social Engagement",
+    logoPath: "/assets/companies/myle.png",
+    overviewImage: "/assets/hanzo-site-animation/block0/32.png",
+    detailImage: "/assets/innovation/hardwork.png",
+    fullDescription: [
+      "Guided MYLE TAP from product positioning through crowdfunding execution, deploying AI-targeted advertising, lifecycle marketing automation, early-adopter community outreach, and demo films.",
+      "Raised $175,497 AUD from 1,044 Indiegogo backers, boosted social engagement by 150%, and established an early category benchmark for wearable AI.",
+    ],
+    strategy: [
+      "Shaped product narrative for an intuitive, voice-activated wearable AI assistant.",
+      "Designed and launched an end-to-end Indiegogo crowdfunding campaign.",
+      "Deployed Sensei AI for precision paid media and automated backer nurture flows.",
+      "Engaged early adopters and productivity enthusiasts through personalized outreach.",
+      "Created crisp demonstration videos showing real-world voice-to-action workflows.",
+    ],
+    results: [
+      "Raised $175,497 AUD from 1,044 backers on Indiegogo.",
+      "Generated widespread early-adopter adoption and strong community reviews.",
+      "Successfully launched MYLE TAP, helping define the wearable AI hardware category.",
+      "Increased social media engagement by 150% during the crowdfunding campaign.",
+      "Built a loyal core of product evangelists and repeat backers.",
+    ],
+    hanzoStack: ["Social", "Marketing", "Flow", "Campaigns"],
+    nextSlug: "unikoin",
+  },
+  {
+    id: 8,
+    slug: "unikoin",
+    title: "UNIKOIN GOLD",
+    tagline: "Pioneering Esports Betting",
+    category: "Gaming & Esports",
+    summary: "Launch the first regulated esports bookmaker ecosystem and mobilize a global gaming community.",
+    headlineMetric: "120K ETH",
+    headlineMetricLabel: "Global Launch Raised",
+    secondaryMetric: "+200% Launch Traffic",
+    logoPath: "/assets/companies/unikain.svg",
+    overviewImage: "/assets/hanzo-site-animation/block2/54.png",
+    detailImage: "/assets/innovation/conference.png",
+    fullDescription: [
+      "Built esports-native branding, high-converting launch surfaces, global PR and acquisition campaigns, creator partnerships across competitive gaming, and high-energy launch video assets.",
+      "Raised over 120K ETH, drove a 200% surge in launch traffic, doubled social media engagement (+100%), and positioned Unikoin Gold as a category-defining esports ecosystem.",
+    ],
+    strategy: [
+      "Crafted authentic esports branding and conversion-engineered launch pages.",
+      "Executed synchronized global launch campaigns and tier-one press outreach.",
+      "Deployed AI-driven programmatic advertising across global gaming audiences.",
+      "Partnered with marquee esports creators and personalities to build instant trust.",
+      "Produced high-impact video showcases highlighting Unikoin Gold utility.",
+    ],
+    results: [
+      "Raised over 120K ETH, establishing market leadership in esports gaming.",
+      "Achieved a 200% increase in website traffic during the launch window.",
+      "Built a vibrant global community of esports fans and competitive gamers.",
+      "Established Unikoin Gold as a flagship digital token in competitive esports.",
+      "Increased social media engagement by 100% across targeted campaigns.",
+    ],
+    hanzoStack: ["Campaigns", "Social", "Insights", "Kai"],
+    nextSlug: "wolf",
+  },
+  {
+    id: 0,
+    slug: "wolf",
+    title: "100% Wolf",
+    tagline: "Maximizing TVOD Release ROI",
+    category: "Film & Media Distribution",
+    summary: "Drive direct transactional video-on-demand (TVOD) sales through micro-audience intelligence.",
+    headlineMetric: "$1M+",
+    headlineMetricLabel: "Direct Sales on <$30K Spend",
+    secondaryMetric: "38% Non-Traditional Audiences",
+    overviewImage: "/assets/hanzo-site-animation/block0/20.png",
+    detailImage: "/assets/innovation/team.png",
+    fullDescription: [
+      "Deployed AI audience modeling to uncover overlooked buyer cohorts, slashed wasted media spend, built platform-tailored video creative, and activated lifecycle email campaigns for the 100% Wolf TVOD release.",
+      "Generated over $1M in direct sales from less than $30,000 in ad spend — with 38% of sales originating from non-traditional audience subsets discovered by Sensei AI — while lifting engagement by 20%.",
+    ],
+    strategy: [
+      "Executed a capital-efficient media strategy targeting high-intent micro-audiences.",
+      "Used AI audience profiling to uncover non-obvious buyer cohorts and compress CPA.",
+      "Tailored video and visual creative assets natively for each digital distribution channel.",
+      "Activated lifecycle email sequences to convert warm family-entertainment audiences.",
+      "Continuously reallocated budget toward top-converting segments in real time.",
+    ],
+    results: [
+      "Generated over $1M in sales on less than $30,000 in ad spend.",
+      "Identified non-traditional audience subsets driving 38% of total direct sales.",
+      "Lowered acquisition costs and created a repeatable playbook for future film releases.",
+      "Achieved a 20% lift in audience engagement across digital channels.",
+      "Positioned 100% Wolf as a top holiday family entertainment release.",
+    ],
+    hanzoStack: ["Science", "Insights", "Campaigns", "Kai"],
+    nextSlug: "triller",
+  },
+];
+
+export const CASE_STUDY_SLUGS = CASE_STUDIES.map((cs) => cs.slug);
+
+export function getCaseStudyBySlugOrId(slugOrId: string | undefined): CaseStudy | undefined {
+  if (!slugOrId) return undefined;
+  const normalized = slugOrId.trim().toLowerCase();
+  const bySlug = CASE_STUDIES.find((cs) => cs.slug === normalized);
+  if (bySlug) return bySlug;
+  if (/^\d+$/.test(normalized)) {
+    const id = Number(normalized);
+    return CASE_STUDIES.find((cs) => cs.id === id);
+  }
+  return undefined;
+}
