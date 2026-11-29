@@ -1,5 +1,5 @@
-import React, { ReactNode } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { type ReactNode } from "react";
+import { motion, AnimatePresence, useReducedMotion, type Transition } from "framer-motion";
 import { useLocation } from "react-router-dom";
 
 interface PageTransitionProps {
@@ -9,7 +9,7 @@ interface PageTransitionProps {
 const pageVariants = {
   initial: {
     opacity: 0,
-    y: 20,
+    y: 16,
   },
   in: {
     opacity: 1,
@@ -17,18 +17,23 @@ const pageVariants = {
   },
   out: {
     opacity: 0,
-    y: -10,
+    y: -8,
   },
 };
 
-const pageTransition = {
+const pageTransition: Transition = {
   type: "tween",
-  ease: "anticipate",
-  duration: 0.3,
+  ease: "easeOut",
+  duration: 0.25,
 };
 
 const PageTransition = ({ children }: PageTransitionProps) => {
   const location = useLocation();
+  const prefersReduced = useReducedMotion();
+
+  if (prefersReduced) {
+    return <div>{children}</div>;
+  }
 
   return (
     <AnimatePresence mode="wait">

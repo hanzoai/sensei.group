@@ -71,7 +71,9 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     document.documentElement.dataset.typographySpacing = typographySpacing;
     document.documentElement.dataset.typographyWeight = typographyWeight;
     document.documentElement.classList.toggle('dark', isDarkMode);
+    document.documentElement.classList.toggle('t_dark', isDarkMode);
     document.documentElement.classList.toggle('light', !isDarkMode);
+    document.documentElement.classList.toggle('t_light', !isDarkMode);
     
     // Apply typography variables
     const root = document.documentElement;
