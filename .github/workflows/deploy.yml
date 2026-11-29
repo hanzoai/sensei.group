@@ -1,0 +1,61 @@
+name: deploy
+
+# sensei.group, served from the Hanzo Sites object-store plane.
+#
+# `vite build` writes dist/ (including static HTML entrypoints for / and all
+# 11 case-study routes, with no 404.html catch-all so unknown routes return 404).
+# On pushes to main (or manual dispatch), hanzoai/ci/.github/actions/site@v1
+# publishes dist/ to s3://hanzo-sites/hanzo/sensei-group, served by the
+# sensei-group-static route in universe.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-sensei-group-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: [hanzo-build-linux-amd64]
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Build static export
+        run: |
+          set -euo pipefail
+          pnpm build
+          test -s dist/index.html || { echo "::error::vite build produced no dist/index.html"; exit 1; }
+          test ! -e dist/404.html || { echo "::error::dist/404.html must not exist"; exit 1; }
+          echo "exported $(find dist -type f | wc -l) files"
+
+      - name: Test
+        run: pnpm test
+
+      - name: Publish to the Sites plane
+        if: github.event_name != 'pull_request'
+        uses: hanzoai/ci/.github/actions/site@v1
+        with:
+          slug: sensei-group
+          dir: dist
+        env:
+          KMS_CLIENT_ID: ${{ secrets.KMS_CLIENT_ID }}
+          KMS_CLIENT_SECRET: ${{ secrets.KMS_CLIENT_SECRET }}

@@ -2,6 +2,7 @@
   "name": "@sensei/site",
   "private": true,
   "version": "0.0.1",
+  "packageManager": "pnpm@11.1.0",
   "type": "module",
   "scripts": {
     "dev": "NODE_OPTIONS='--no-warnings' vite",
